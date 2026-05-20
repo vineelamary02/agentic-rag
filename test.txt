@@ -1,0 +1,7 @@
+Artificial intelligence is transforming the world.
+Machine learning allows computers to learn from data.
+Deep learning uses neural networks with many layers.
+RAG stands for Retrieval-Augmented Generation.
+It combines search with language models to answer questions.
+Vector databases store embeddings for semantic search.
+Agents can use tools like search and retrieval to reason step by step.
